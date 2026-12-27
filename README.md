@@ -39,3 +39,9 @@ A dry trap after a vacancy can allow sewer odours indoors; a persistent odour ca
 Service visits are arranged subject to scope, access, availability and local requirements. These materials are educational and do not replace a site inspection.
 
 تُنسّق الزيارة بعد تأكيد المنطقة ونطاق العمل وإمكانية الوصول والموعد والمتطلبات المحلية. هذا دليل توعوي وليس تشخيصًا للعقار.
+
+
+## Related published educational content | مواد توعوية منشورة ذات صلة
+
+- [X — رائحة مجارٍ بعد السفر: ملاحظات تساعد في تحديد المصدر](https://x.com/maribsanitation/status/2137010076585996605)
+- [Instagram — رائحة قرب البالوعة بعد العودة من السفر: توعية مصوّرة](https://www.instagram.com/p/Dhb1ngniGUZ/)
