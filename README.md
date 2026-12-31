@@ -45,3 +45,7 @@ Service visits are arranged subject to scope, access, availability and local req
 
 - [X — رائحة مجارٍ بعد السفر: ملاحظات تساعد في تحديد المصدر](https://x.com/maribsanitation/status/2137010076585996605)
 - [Instagram — رائحة قرب البالوعة بعد العودة من السفر: توعية مصوّرة](https://www.instagram.com/p/Dhb1ngniGUZ/)
+
+- [YouTube — معالجة روائح المجاري في الإمارات: ثلاث خطوات لتحديد المصدر](https://www.youtube.com/watch?v=Zj9x2r1gPok) — فيديو توعوي عن تحديد المصدر.
+- [Reddit — لماذا تعود رائحة المجاري رغم التنظيف؟](https://www.reddit.com/user/maribsanitation1/comments/1yudnn9/) — مقال الإمارات السبع.
+- [Bluesky — رائحة المجاري في عجمان بعد إغلاق الشقة](https://bsky.app/profile/did:plc:isajpcu6ihrqrneuv7xx3hcc/post/3n5nf7xbnvi2s) — الحاجز المائي وتكرار المشكلة.
