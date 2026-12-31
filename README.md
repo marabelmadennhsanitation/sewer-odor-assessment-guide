@@ -49,3 +49,5 @@ Service visits are arranged subject to scope, access, availability and local req
 - [YouTube — معالجة روائح المجاري في الإمارات: ثلاث خطوات لتحديد المصدر](https://www.youtube.com/watch?v=Zj9x2r1gPok) — فيديو توعوي عن تحديد المصدر.
 - [Reddit — لماذا تعود رائحة المجاري رغم التنظيف؟](https://www.reddit.com/user/maribsanitation1/comments/1yudnn9/) — مقال الإمارات السبع.
 - [Bluesky — رائحة المجاري في عجمان بعد إغلاق الشقة](https://bsky.app/profile/did:plc:isajpcu6ihrqrneuv7xx3hcc/post/3n5nf7xbnvi2s) — الحاجز المائي وتكرار المشكلة.
+
+- [LinkedIn — روائح الصرف في أبوظبي وعجمان: سجل الملاحظات لمديري العقارات](https://www.linkedin.com/feed/update/urn:li:share:7542900159865647104)
