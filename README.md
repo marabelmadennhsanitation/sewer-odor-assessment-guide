@@ -51,3 +51,5 @@ Service visits are arranged subject to scope, access, availability and local req
 - [Bluesky — رائحة المجاري في عجمان بعد إغلاق الشقة](https://bsky.app/profile/did:plc:isajpcu6ihrqrneuv7xx3hcc/post/3n5nf7xbnvi2s) — الحاجز المائي وتكرار المشكلة.
 
 - [LinkedIn — روائح الصرف في أبوظبي وعجمان: سجل الملاحظات لمديري العقارات](https://www.linkedin.com/feed/update/urn:li:share:7542900159865647104)
+
+- [LinkedIn — Sewer Odour Treatment in the UAE: How to Identify and Resolve Persistent Drain Smells](https://www.linkedin.com/pulse/sewer-odour-treatment-uae-how-identify-resolve-drain-smells-marab-yzzjf/)
